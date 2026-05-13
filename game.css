@@ -1,0 +1,70 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    text-align: center;
+}
+h1{
+    background-color: rgba(29, 18, 1, 0.884);
+    color: rgb(39, 126, 201);
+    height: 5rem;
+    line-height: 5rem;
+}
+img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover; 
+    border-radius: 50%;
+    
+    
+}
+.choice{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+}
+
+.choice:hover{
+    /*opacity: 0.5;*/
+    cursor: pointer;
+    background-color: rgba(24, 24, 24, 0.884);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.choices{
+    display: flex;
+    justify-content: center; /* for horizontaly center*/
+    align-items: center; /*for verticalical center*/
+
+}
+
+.scoreboard{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    gap: 7rem;
+
+}
+#userscore, #compscore{
+    font-size: 3rem;
+
+}
+#msg{
+    background-color: rgba(1, 11, 29, 0.884);
+    color: white;
+    text-align: center;
+    font-size: 2rem;
+    display: inline;/*backgroundcolor come acc to text size */
+    padding: 1rem;
+    border-radius: 5px;
+}
+.messagebox{
+    margin-top: 3rem;
+}
+#admin{
+    background-color: blueviolet;
+    color: white;
+    margin: 2%;
+}
